@@ -33,6 +33,7 @@ under **PrakharYadav Skills** in `npx skills list`.
 | [`grounded-deliverable`](skills/grounded-deliverable/SKILL.md) | Task-agnostic quality protocol for any deliverable that makes claims about real code, systems or data: fresh sources, a claims ledger, cross-examined leads, open findings, and checking the artifact as the reader will meet it. |
 | [`study-book`](skills/study-book/SKILL.md) | Printable A4 self-study book (PDF) plus an interactive HTML companion that teaches a topic from zero, grounded in real repos and PRs. Bundles build, page-number, render-QA and companion-test scripts (Node + Playwright, Python + PyMuPDF). |
 | [`bro`](skills/bro/SKILL.md) | Restates the last message in plain human language with no jargon. Created by [Lauren Tan (poteto)](https://github.com/poteto) ([X](https://x.com/poteto)) in [pstack](https://github.com/cursor/plugins/tree/main/pstack); included with attribution. |
+| [`catch-me-up`](skills/catch-me-up/SKILL.md) | Catch me up with the work done in plain human language, with no jargon. |
 | [`interior-designer`](skills/interior-designer/SKILL.md) | Evidence-aware interior design: room diagnosis, space planning, lighting, materials, visualization, product research and execution planning. |
 | [`work-notes`](skills/work-notes/SKILL.md) | Creates or resumes a dedicated folder of notes for one piece of work (a STRY, DEF or CS item, or a named task): plan, decisions, flow, walkthrough and handoff, kept outside git repositories. |
 
